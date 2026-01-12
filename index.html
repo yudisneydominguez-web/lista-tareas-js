@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tareas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lista de Tareas</h1>
+    <p>Organiza tu día</p>
+</header>
+
+<main>
+    <section>
+        <input type="text" id="tareaInput" placeholder="Escribe una tarea">
+        <button id="agregarBtn">Agregar</button>
+        <button id="limpiarBtn">Limpiar completadas</button>
+        <p id="mensajeError"></p>
+    </section>
+
+    <section>
+        <ul id="listaTareas"></ul>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
